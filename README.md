@@ -46,6 +46,14 @@ Multiple URIs are separated by a comma.  (e.g. "https://fred:9200, https://georg
 Reference: [Microsoft Configuration introduction](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration)
 
 ## Build
+
+Install the .NET 10 SDK version specified in `global.json` (10.0.404 or a later
+10.0 SDK allowed by its roll-forward policy) and configure the GitHub NuGet feed
+as described in [the integration test instructions](integration-tests/README.md#nuget-configuraiton).
+
+Deployment hosts require the ASP.NET Core 10 runtime. For IIS deployments, install
+the .NET 10 Hosting Bundle before deploying the published API.
+
 ```
 cd sitewide-search-api
 
